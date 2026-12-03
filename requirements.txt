@@ -1,0 +1,27 @@
+# --- Core ------------------------------------------------------------------
+openai-agents==0.22.0          # pulls in the `openai` client automatically
+pydantic>=2.13
+pydantic-settings>=2.15
+python-dotenv>=1.2
+
+# --- Tools -----------------------------------------------------------------
+httpx>=0.28                    # weather and web search; already pulled in by openai
+tzdata>=2025.2                 # IANA time zones for the clock tool on Windows
+
+# --- Resilience ------------------------------------------------------------
+tenacity>=9.0                  # backoff for 429 / transient network errors
+
+# --- Phase 3+ (database) ---------------------------------------------------
+sqlalchemy[asyncio]>=2.0.52
+aiosqlite>=0.22
+alembic>=1.14
+
+# --- Phase 6+ (API) --------------------------------------------------------
+fastapi>=0.141
+uvicorn[standard]>=0.52
+
+# --- Dev / test ------------------------------------------------------------
+pytest>=8.0
+pytest-asyncio>=0.24
+httpx>=0.28
+ruff>=0.8
