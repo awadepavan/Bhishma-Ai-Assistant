@@ -1,6 +1,6 @@
 # Bhishma
 
-A private, local-first personal AI assistant with persistent long-term memory.
+A private,  personal AI assistant with persistent long-term memory.
 
 Built on the **OpenAI Agents SDK** for Python, running on **Gemini** through its
 OpenAI-compatible API. Provider choice is a single environment variable.
